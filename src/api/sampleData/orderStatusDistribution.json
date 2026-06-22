@@ -1,0 +1,11 @@
+{
+  "code": 0,
+  "msg": "成功",
+  "data": [
+    { "value": 335, "name": "待付款", "itemStyle": { "color": "#f093fb" } },
+    { "value": 310, "name": "待发货", "itemStyle": { "color": "#4facfe" } },
+    { "value": 234, "name": "运输中", "itemStyle": { "color": "#667eea" } },
+    { "value": 135, "name": "已完成", "itemStyle": { "color": "#00f2fe" } },
+    { "value": 148, "name": "已取消", "itemStyle": { "color": "#f5576c" } }
+  ]
+}

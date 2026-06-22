@@ -1,0 +1,11 @@
+{
+  "code": 0,
+  "msg": "成功",
+  "data": [
+    { "value": 1048, "name": "数码产品", "itemStyle": { "color": "#667eea" } },
+    { "value": 735, "name": "服装配饰", "itemStyle": { "color": "#764ba2" } },
+    { "value": 580, "name": "家居生活", "itemStyle": { "color": "#f093fb" } },
+    { "value": 484, "name": "运动户外", "itemStyle": { "color": "#f5576cC" } },
+    { "value": 300, "name": "图书音像", "itemStyle": { "color": "#4facfe" } }
+  ]
+}
