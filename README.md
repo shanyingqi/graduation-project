@@ -85,7 +85,3 @@ npm run build
 └── package.json        # 项目配置
 └── README.md
 ```
-
-## 说明
-
-本项目使用模拟数据，所有数据存储在 `src/mock/data.js` 中，实际项目中需要对接后端API。
